@@ -1,4 +1,4 @@
-# 📊 Project 1: Monitoring Stack with Prometheus & Grafana using Ansible on AWS EC2
+# Monitoring Stack with Prometheus & Grafana using Ansible on AWS EC2
 
 This project demonstrates how to automate the setup of Prometheus, Node Exporter, and Grafana on an AWS EC2 instance using **Ansible**. The automation simplifies deployment and enhances consistency across environments.
 
